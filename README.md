@@ -1,10 +1,9 @@
+# Gym Membership Management System
 
-# 🏋️ Gym Membership Management System
-
-## 📌 Project Description
+## Project Description
 The Gym Membership Management System is a Python-based application designed to manage gym members efficiently. It allows users to add, display, search, update, and delete member records. It also supports membership renewal, membership plans, expiry tracking, and revenue analysis.
 
-## 🚀 Features
+## Features
 - Add new gym members
 - Display all registered members
 - Search members using Member ID
@@ -16,7 +15,7 @@ The Gym Membership Management System is a Python-based application designed to m
 - View total members and revenue analysis
 - Store member details permanently using JSON file handling
 
-## 🛠️ Technologies Used
+## Technologies Used
 - Python
 - Object-Oriented Programming (OOP)
 - Classes and Objects
@@ -24,44 +23,39 @@ The Gym Membership Management System is a Python-based application designed to m
 - File Handling
 - JSON
 
-## 💰 Membership Plans
+## Membership Plans
 
 | Plan | Fee |
-|---|---:|
 | Monthly | ₹1,000 |
 | Quarterly | ₹2,500 |
 | Yearly | ₹8,000 |
 
-## 📂 Project Structure
-
-```text
+## Project Structure
+text
 Gym-Membership-Management/
 │
 ├── main.py
 ├── classes.py
 ├── data.txt
 └── README.md
-```
 
-## ▶️ How to Run the Project
+## How to Run the Project
 
 1. Install Python on your computer.
 2. Download or clone this repository.
 3. Open the project folder in VS Code or any Python IDE.
 4. Make sure the import statement in `main.py` is:
 
-```python
+python
 from classes import Gym
-```
 
 5. Run the application:
 
-```bash
+bash
 python main.py
-```
 
-## 🎯 Objective
+## Objective
 The main objective of this project is to reduce manual work, save time, maintain accurate member records, and make gym management simple and efficient.
 
-## 👨‍💻 Author
+## Author
 Created as a Python mini project to demonstrate Object-Oriented Programming concepts and file handling.
